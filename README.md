@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Sultan 👋
 
-<!--
-**sultanabojouma/sultanabojouma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd-year Cybersecurity Engineering student  
+🛡 Blue Team / SOC Analyst in training  
 
-Here are some ideas to get you started:
+## 🔐 Interests
+- Security Operations (SOC)
+- Log Analysis & SIEM
+- Incident Response
+- Threat Detection
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Linux, Bash, Python, C++
+- Networking: TCP/IP, DNS, HTTP
+- Tools: Wireshark, Nmap, Splunk
+
+## 📂 Projects
+- SOC Home Lab (in progress)
+- TryHackMe Blue Team Labs (in progress)
